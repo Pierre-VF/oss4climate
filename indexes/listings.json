@@ -540,7 +540,8 @@
                 "url": "https://github.com/stac-utils/stac-index"
             },
             {
-                "licence": "?",
+                "licence": "Other",
+                "licence_url": "https://raw.githubusercontent.com/wenhwu/awesome-remote-sensing-change-detection/refs/heads/master/LICENSE",
                 "target_count": 96,
                 "url": "https://github.com/wenhwu/awesome-remote-sensing-change-detection"
             }
